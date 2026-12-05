@@ -22,7 +22,7 @@ bin/
 /dist/
 /nbdist/
 /.nb-gradle/
-
+q
 ### VS Code ###
 .vscode/
 
@@ -31,6 +31,9 @@ bin/
 
 .idea/
 *.iml
+
+# Maven build output
+target/
 
 # Compiled Java files
 *.class
