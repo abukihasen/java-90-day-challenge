@@ -3,7 +3,7 @@ package cs.challeng.day20;
 import java.util.Arrays;
 import java.nio.charset.StandardCharsets;
 import java.io.FileInputStream;
-import java.io.FileOutputStre
+import java.io.FileOutputStream;
 import java.io.IOException;
 
 
