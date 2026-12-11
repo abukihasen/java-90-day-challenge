@@ -39,8 +39,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>cs.challeng.day25.Day25Engine</mainClass>
-                </configuration>
+                    <mainClass>cs.challeng.day26.Day26Engine</mainClass>                </configuration>
             </plugin>
 
         </plugins>

@@ -25,6 +25,7 @@ bin/
 
 *.ser
 
+*.txt
 ### VS Code ###
 .vscode/
 
