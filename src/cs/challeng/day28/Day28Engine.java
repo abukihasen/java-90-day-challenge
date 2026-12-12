@@ -5,19 +5,18 @@ import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
-import javafx.scene.layout.HBox;
-import javafx.scene.layout.VBox;
+import javafx.scene.layout.GridPane;
 import javafx.stage.Stage;
 
 
 public class Day28Engine extends Application {
-   public static void main(String[] args) {
+    public static void main(String[] args) {
         launch(args);
     }
 
     @Override
     public void start(Stage stage){
-        Label title = new Label("Student Greeting App");
+        Label title = new Label("Student Registration");
 
         Label nameLabel = new Label("student Name:");
         TextField nameField = new TextField();
@@ -27,39 +26,49 @@ public class Day28Engine extends Application {
         TextField departmentField = new TextField();
         departmentField.setPromptText("Enter your Department");
 
-        Button greetMe = new Button("Greet");
+        Button submit = new Button("Submit");
 
         Label resultLabel = new Label("Your result will appear here.");
 
-        HBox hbox1 = new HBox(10);
-        HBox hbox2 = new HBox(10);
-
-        VBox root = new VBox(10);
-
-        hbox1.getChildren().addAll(nameLabel,nameField);
-        hbox2.getChildren().addAll(departmentLabel,departmentField);
-
-        root.getChildren().addAll(title,hbox1,hbox2,greetMe,resultLabel);
-
-        greetMe.setOnAction(event -> {
-                    String name = nameField.getText().trim();
-                    String department = departmentField.getText().trim();
-
-                    if (name.isBlank() || department.isBlank()) {
-                        resultLabel.setText("please Enter both textFields");
-                    } else {
-                        resultLabel.setText("Hello " + name +
-                                "  Your Department is " + department);
-                    }
-                });
+        GridPane gridPane= new GridPane(10,10);
 
 
-            Scene scene = new Scene(root, 600, 400);
+        gridPane.add(title,0,0,2,1);
+        gridPane.add(nameLabel,0,1);
+        gridPane.add(nameField,1,1);
+        gridPane.add(departmentLabel,0,2);
+        gridPane.add(departmentField,1,2);
+        gridPane.add(submit,0,3,2,1);
+        gridPane.add(resultLabel,0,4,2,1);
 
-            stage.setTitle("Greeting Stage");
-            stage.setScene(scene);
-            stage.show();
 
 
-   }
+
+
+
+
+        submit.setOnAction(event -> {
+            String name = nameField.getText().trim();
+            String department = departmentField.getText().trim();
+
+            if (name.isBlank() || department.isBlank()) {
+                resultLabel.setText("please Enter both textFields");
+            } else {
+                resultLabel.setText("Hello " + name +
+                        "  Your Department is " + department);
+            }
+        });
+
+
+        Scene scene = new Scene(gridPane, 600, 400);
+
+        stage.setTitle("Student Registration");
+        stage.setScene(scene);
+        stage.show();
+        System.out.println("=== DAY 28: GRID LAYOUT PANES — GRIDPANE 2D MATRIX FORM LAYOUTS ===");
+        System.out.println("Execution Completed Successfully.");
+
+
+
+    }
 }
