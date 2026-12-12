@@ -14,6 +14,7 @@
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.11.4</junit.version>
+        <javafx.mainClass>cs.challeng.day28.Day28Engine</javafx.mainClass>
     </properties>
 
     <!-- Keep your existing src folder -->
@@ -39,7 +40,8 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.8</version>
                 <configuration>
-                    <mainClass>cs.challeng.day28.Day28Engine</mainClass>                </configuration>
+                    <mainClass>${javafx.mainClass}</mainClass>
+                </configuration>
             </plugin>
 
         </plugins>
