@@ -179,8 +179,10 @@ public class Day33Engine extends Application {
     stage.setScene(scene);
     stage.setTitle("Student Manager");
     stage.show();
+        System.out.println("Execution Completed Successfully.");
     }
     public static void main(String[] args) {
+        System.out.println("=== DAY 33: MILESTONE 2 CAPSTONE — JAVAFX DESKTOP STUDENT MANAGER ===");
         launch(args);
     }
 }
