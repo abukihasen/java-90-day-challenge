@@ -1,0 +1,17 @@
+#root{
+    -fx-background-color: #6693ef;
+}
+.button{
+    -fx-background-color: #41bd41;
+    -fx-text-fill: aqua;
+    font-size: 20px;
+}
+.button:hover{
+    -fx-background-color: #0755f1;
+}
+#title{
+    -fx-font-size: 20px;
+    -fx-font-family: Arial;
+    -fx-font-weight: bold;
+    -fx-text-fill: #d8c501;
+}
